@@ -1,0 +1,12 @@
+C:\Users\User\Desktop\OOP\Морской бой\obj\Debug\net8.0-windows\SeaBattle.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\OOP\Морской бой\obj\Debug\net8.0-windows\Views\MainWindow.baml
+C:\Users\User\Desktop\OOP\Морской бой\obj\Debug\net8.0-windows\Views\StatisticsWindow.baml
+C:\Users\User\Desktop\OOP\Морской бой\obj\Debug\net8.0-windows\Views\MainWindow.g.cs
+C:\Users\User\Desktop\OOP\Морской бой\obj\Debug\net8.0-windows\Views\StatisticsWindow.g.cs
+C:\Users\User\Desktop\OOP\Морской бой\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\User\Desktop\OOP\Морской бой\obj\Debug\net8.0-windows\SeaBattle_MarkupCompile.cache
+C:\Users\User\Desktop\OOP\Морской бой\obj\Debug\net8.0-windows\SeaBattle.g.resources
+C:\Users\User\Desktop\OOP\Морской бой\obj\Debug\net8.0-windows\SeaBattle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\OOP\Морской бой\obj\Debug\net8.0-windows\SeaBattle.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\OOP\Морской бой\obj\Debug\net8.0-windows\SeaBattle.AssemblyInfo.cs
+C:\Users\User\Desktop\OOP\Морской бой\obj\Debug\net8.0-windows\SeaBattle.csproj.CoreCompileInputs.cache
